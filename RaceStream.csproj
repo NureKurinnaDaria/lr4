@@ -1,0 +1,26 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net9.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <LangVersion>latest</LangVersion>
+    <ServerGarbageCollector>false</ServerGarbageCollector>
+    <ConcurrentGarbageCollection>false</ConcurrentGarbageCollection>
+    <TieredPGO>true</TieredPGO>
+  </PropertyGroup>
+
+  <ItemGroup Condition="'$(NOPG)' != 'true'">
+    <PackageReference Include="Npgsql" Version="9.0.3" />
+    <PackageReference Include="Azure.Messaging.EventHubs" Version="5.11.5" />
+  </ItemGroup>
+
+  <PropertyGroup Condition="'$(NOPG)' == 'true'">
+    <DefineConstants>$(DefineConstants);NOPG</DefineConstants>
+  </PropertyGroup>
+  <ItemGroup Condition="'$(NOPG)' == 'true'">
+    <Compile Remove="PgSource.cs;AzureSender.cs" />
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,9 @@
+bin/
+obj/
+.vs/
+__pycache__/
+results.csv
+results_*.json
+tmp.json
+report/assets/
+report/*.docx

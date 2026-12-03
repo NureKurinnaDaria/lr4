@@ -1,0 +1,24 @@
+{
+  "region": "Sweden Central",
+  "resourceGroup": "rg-khtsd-lr4",
+  "eventHubs": {
+    "namespace": "evhns-khtsd-lr4-daria",
+    "hub": "race-events",
+    "sku": "Standard",
+    "partitions": 2
+  },
+  "asa": { "job": "asa-khtsd-lr4", "streamingUnits": 1, "inputEvents": 250 },
+  "synapse": {
+    "workspace": "syn-khtsd-lr4-daria",
+    "storage": "stkhtsdlr4daria",
+    "rows": 500000,
+    "times": {
+      "S1": [2763, 1315, 1341, 1213, 1439],
+      "S2": [4652, 783, 951, 1760, 1011],
+      "S3": [2224, 1973, 1443, 1433, 1502],
+      "S4": [1017, 936, 1116, 1930, 930],
+      "S5": [1019, 891, 830, 839, 859],
+      "S6": [1485, 1144, 1126, 1128, 1265]
+    }
+  }
+}
