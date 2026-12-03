@@ -54,4 +54,4 @@
 
 ## Відеозахист
 
-Посилання на відеозахист:
+Посилання на відеозахист: https://drive.google.com/file/d/1BeikTLu5vpKFEu-G2N3ZJRIqPHS7yCB-/view?usp=sharing
